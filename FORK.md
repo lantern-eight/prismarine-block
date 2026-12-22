@@ -25,6 +25,7 @@ come in with the next release.
 |---|---|---|---|---|
 | Reads a block's metadata, properties and state id by state index when the registry's state ids are hashes, as on a current Bedrock server | @Pix3lPirat3's and @mc-zuri's PR, at `e4fcd1c` (same tree as its head `139fbd0`) | [#129](https://github.com/PrismarineJS/prismarine-block/pull/129) open | Bedrock | A release has #129 |
 | Bedrock `getSignText` reads `FrontText` and `BackText` (signs from 1.20 on), and no longer throws | Ours, `fix/bedrock-sign-text`, taken by `take/bedrock-sign-text` | [#136](https://github.com/PrismarineJS/prismarine-block/pull/136) open | Bedrock | A release has #136 |
+| A Bedrock block's `hash` is worked out when it is asked for, not for every block made: more than half the time of a search of the world, and nothing in these libraries reads it | Ours, `fix/hash-when-asked`, taken by `take/hash-when-asked` | Not offered yet | Bedrock | A release has it |
 
 Mindcraft reads Bedrock sign text itself (`src/agent/bedrock/edition.js`), so the sign fix changes nothing the
 bot does today; it is here so the fix this fork offered is the one it runs.
