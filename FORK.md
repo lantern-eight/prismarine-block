@@ -35,6 +35,7 @@ bot does today; it is here so the fix this fork offered is the one it runs.
 | Tag | Date | What changed |
 |---|---|---|
 | `v1.23.0-int.1` | 2026-12-21 | First tag of `integration`: replaces `bedrock-combined` (`e4fcd1c`), which only Mindcraft's Bedrock branch pinned (Java used the npm release). Adds the sign fix |
+| `v1.23.0-int.2` | 2026-12-22 | A Bedrock block's `hash` is worked out only when it is asked for (`take/hash-when-asked`). Nothing else |
 
 ## Working Here
 
